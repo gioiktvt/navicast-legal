@@ -22,14 +22,14 @@ NaviCast is an Android companion app that forwards turn-by-turn navigation icons
 
 **Notification content — the turn text, addresses, ETA and place names NaviCast reads — is never collected, stored, or transmitted off your device, on any tier.** It is processed locally and discarded.
 
-Two things can leave your phone: **what you type into place search**, with an approximate position (all tiers, section 2d), and **location** on the Ultimate tier once you enable the live map (section 2b). Neither is stored on a NaviCast server.
+Two things can leave your phone: **what you type into place search**, with an approximate position (all tiers, section 2d), and **location** — once you enable the live map (Ultimate tier) or the speed / speed-limit / camera-warning readout shown while Google Maps guides you (all tiers). Both are covered in section 2b. Neither is stored on a NaviCast server.
 
 If you read nothing else, read this:
 - ❌ No user accounts, no login.
 - ❌ No analytics, no tracking, no advertising.
 - ❌ No notification content (text, addresses, ETA, place names) is ever uploaded, stored on a server, or shared with third parties.
 - ❌ No contacts, microphone, camera, SMS, or storage access.
-- ⚠️ **Location** — Ultimate tier only, and only once you enable the live map. See section 2b.
+- ⚠️ **Location** — optional, and only if you grant it yourself: for the live map (Ultimate tier), and for the speed limit / camera warnings / road signs / route line shown while Google Maps guides you (all tiers). See section 2b.
 - ⚠️ **Place search** — the term you type and an approximate position are sent to find places, and are not stored. See section 2d.
 - ✅ Reads Google Maps notifications (only) on your device, converts them to a watch-friendly notification, and hands it to the paired watch.
 - 💳 NaviCast is free to try. After a free trial period, a **one-time in-app purchase** unlocks the app permanently. The purchase is processed entirely by **Google Play Billing** — NaviCast never sees, handles, or stores your payment-card details, and no purchase is tied to any account we hold (we hold none).
@@ -38,12 +38,12 @@ If you read nothing else, read this:
 
 ## 2. Data we collect
 
-NaviCast collects **no personal data** — no name, account or device identifier. Only place searches (section 2d) and, on the Ultimate tier, location (section 2b) leave your device, and neither is stored on a NaviCast server. Specifically:
+NaviCast collects **no personal data** — no name, account or device identifier. Only place searches (section 2d) and location (section 2b) leave your device, and neither is stored on a NaviCast server. Specifically:
 
 | Data type | Collected? | Notes |
 |---|---|---|
 | Personal identifiers (name, email, phone, account ID) | ❌ No | App has no account system |
-| Location | ⚠️ Yes — Ultimate tier only | Powers the live map and standalone navigation; coordinates are sent to map service providers. See section 2b |
+| Location | ⚠️ Yes — optional, you grant it | Powers the live map and standalone navigation (Ultimate tier), and the speed limit, camera warnings, road signs and route line shown while another nav app is guiding you (all tiers). Coordinates are sent to map service providers. See section 2b |
 | Place-search terms | ⚠️ Sent, not stored | The term you type and an approximate position, to find places. See section 2d |
 | Contacts, SMS, call logs | ❌ No | These permissions are **not requested** |
 | Notification content (Google Maps maneuver text, addresses) | ⚠️ Read only on-device | Used only to render an icon + distance label on a local notification. Never persisted, logged, or transmitted. |
@@ -61,15 +61,25 @@ NaviCast collects **no personal data** — no name, account or device identifier
 ---
 
 
-## 2b. Location — Ultimate tier only
+## 2b. Location
 
-The **Ultimate** tier adds a live map and a standalone navigation mode. NaviCast requests precise
-location **only when you turn that feature on**. The **Standard** and **Pro** tiers never request location.
+NaviCast requests location **only when you turn on a feature that needs it**, and the core of the
+app — relaying navigation icons to your watch — works fully without it. There are two such
+features:
 
-Location is used to:
+**(a) The live map and standalone navigation — Ultimate tier.** Location is used to:
 - centre the map on where you are, and render the map image sent to your watch;
 - compute the route and the distance to the next turn;
 - turn coordinates into place names when you search for or share an address.
+
+**(b) Speed limit, camera warnings, road signs and the route line while another nav app (Google
+Maps) is guiding you — all tiers.** These appear in the on-screen speed bubble and/or on your
+watch face. Location is used to:
+- work out your current speed and compare it with the road's speed limit;
+- measure the remaining distance to the nearest speed camera or road sign;
+- draw the simulated route line on the watch face.
+
+Speed-camera and road-sign positions live **on your phone** — nothing is queried for that.
 
 **Your coordinates are sent to map service providers**, solely for those purposes, and only while
 you are actively navigating:
@@ -79,15 +89,27 @@ you are actively navigating:
 | Map data | the map area around you | map tiles |
 | Routing | origin and destination | route calculation |
 | Place search | coordinates or a search term | place search and reverse geocoding |
+| Speed limit | the last few positions along the road you are on | read that road's speed limit |
 
 These requests do not carry your name, an account or any identifier created by NaviCast. Like any internet service, these providers can see your IP address.
 
 Apart from the place-search server (section 2d), NaviCast has **no server of its own**, keeps **no location history** anywhere but on your device,
-and **never uses location for advertising, analytics, or profiling**. On Android, NaviCast does **not** request
-background location access.
+and **never uses location for advertising, analytics, or profiling**.
 
-Location runs only after you press **Start** and stops the moment you
-press **Stop**. Turning the map off, or revoking the location permission in Android Settings, ends
+**Background location ("Allow all the time") on Android.** In case (b) Google Maps is the app in
+front of you, so NaviCast sits in the background — and Android only gives a backgrounded app a
+location fix once you have chosen "Allow all the time". NaviCast therefore **does** request this
+permission, but:
+- it is **optional** — you grant it yourself in NaviCast's settings; the app never turns it on for
+  you, and never withholds a feature to pressure you into granting it;
+- it is used **solely for case (b)**, and nothing else;
+- without it the app still works; you just have to open NaviCast once at the start of each trip;
+- the fixes obtained are **never** sent to us, never written to a log, and not retained once they
+  have produced the number currently on screen.
+
+Location runs only after you press **Start** (case a), or while another nav app is actually guiding
+you (case b); it stops the moment you press **Stop** or that app ends the trip. Turning the map
+off, turning the speed bubble off, or revoking the location permission in Android Settings, ends
 this completely.
 
 
@@ -148,9 +170,9 @@ NaviCast requests **only** the minimum permissions needed to do its job:
 | Keep running during navigation | So Android does not stop NaviCast partway through a trip. |
 | In-app purchase | To offer the one-time purchase that unlocks the app after the free trial. No payment data is handled by NaviCast. |
 
-We do **not** request: contacts, SMS, microphone, camera, storage, Bluetooth, phone state, or **background location**.
+We do **not** request: contacts, SMS, microphone, camera, storage, Bluetooth or phone state.
 
-We **do** request **precise location** — Ultimate tier only, and only once you enable the live map. See section 2b.
+We **do** request **precise location** and **background location** ("Allow all the time"). Both are **optional** — only if you turn on a feature that needs them, and the app still works if you decline. See section 2b.
 
 You can revoke notification access at any time:
 **Settings → Apps → Special access → Notification access → toggle NaviCast off.**
@@ -169,7 +191,7 @@ NaviCast uses store billing for purchases, and map service providers for the liv
 - ✅ **Google Play Billing** — used solely to process the one-time in-app purchase that unlocks the app after the free trial.
 - ✅ **Huawei IAP** — the same role as Google Play Billing, for installs from AppGallery.
 - ✅ **Apple In-App Purchase** — the same role as Google Play Billing, for the iPhone app.
-- ✅ **Map service providers** — Ultimate tier on Android and the iPhone app, for map tiles, routing and place search. These receive your coordinates as described in section 2b.
+- ✅ **Map service providers** — the Ultimate tier on Android, the iPhone app, and the speed-limit lookup (all tiers). Used for map tiles, routing, speed limits and place search. These receive your coordinates as described in section 2b.
 - ✅ **Cloudflare** — network provider in front of NaviCast's place-search server. See section 2d.
 
 **Google Play Billing.** When you choose to buy, NaviCast hands you off to the Google Play Store app, which collects and processes your payment entirely on its side. NaviCast only learns whether the unlock succeeded — never your card number, billing address, or any payment instrument. Google's handling of that payment data is governed by **Google's Privacy Policy** (https://policies.google.com/privacy), not by us.
@@ -192,7 +214,7 @@ Specifically:
 - We do not share with analytics providers.
 - We do not share with law enforcement (we have no data to provide).
 
-The first exception is **location on the Ultimate tier**: while you navigate, your coordinates go to the map service providers described in section 2b so they can return map tiles, a route, and place names. Those services are operated by third parties under their own privacy policies. We send them nothing but the coordinates and search terms needed for the request — no identifier, no account, no notification content. Place searches, on every tier, go to NaviCast's own search server, which does not keep them (section 2d).
+The first exception is **location** (section 2b): while you are navigating — with NaviCast itself, or with another nav app once you have turned the speed readout on — your coordinates go to the map service providers described in section 2b so they can return map tiles, a route, and place names. Those services are operated by third parties under their own privacy policies. We send them nothing but the coordinates and search terms needed for the request — no identifier, no account, no notification content. Place searches, on every tier, go to NaviCast's own search server, which does not keep them (section 2d).
 
 The second exception is **payment processing**: if you make a purchase, your payment is handled directly between you and the app store (**Google Play**, **AppGallery** or **Apple**), under that store's own privacy policy. NaviCast neither receives nor forwards that payment data — we only learn whether the unlock succeeded.
 

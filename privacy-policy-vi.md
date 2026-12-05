@@ -22,14 +22,14 @@ NaviCast là ứng dụng Android đi kèm điện thoại, chuyển biểu tư�
 
 **Nội dung thông báo — chữ hướng rẽ, địa chỉ, thời gian tới nơi, tên địa điểm mà NaviCast đọc — không bao giờ được thu thập, lưu trữ hay truyền ra khỏi thiết bị của bạn, ở bất kỳ phiên bản nào.** Nó được xử lý cục bộ rồi bỏ đi.
 
-Có hai thứ có thể rời khỏi điện thoại: **từ khoá bạn gõ khi tìm địa điểm**, kèm vị trí gần đúng (mọi phiên bản, mục 2d), và **vị trí** ở bản Ultimate khi bạn bật bản đồ trực tiếp (mục 2b). Không thứ nào được lưu trên máy chủ của NaviCast.
+Có hai thứ có thể rời khỏi điện thoại: **từ khoá bạn gõ khi tìm địa điểm**, kèm vị trí gần đúng (mọi phiên bản, mục 2d), và **vị trí** khi bạn bật bản đồ trực tiếp (bản Ultimate) hoặc bật số liệu tốc độ — giới hạn tốc độ — cảnh báo camera trong lúc Google Maps dẫn đường (mọi phiên bản). Cả hai đều ở mục 2b. Không thứ nào được lưu trên máy chủ của NaviCast.
 
 Nếu bạn chỉ có thời gian đọc 1 dòng:
 - ❌ Không có tài khoản, không cần đăng nhập.
 - ❌ Không có analytics, không có tracking, không có quảng cáo.
 - ❌ Nội dung thông báo (chữ, địa điểm, ETA, tên đường) **không bao giờ** được upload, không lưu lên server, không chia sẻ với bên thứ ba.
 - ❌ Không truy cập danh bạ, micro, camera, SMS hay bộ nhớ.
-- ⚠️ **Vị trí** — chỉ bản Ultimate, và chỉ khi bạn bật bản đồ trực tiếp. Xem mục 2b.
+- ⚠️ **Vị trí** — tuỳ chọn, chỉ khi bạn tự cấp quyền: cho bản đồ trực tiếp (bản Ultimate), và cho giới hạn tốc độ / cảnh báo camera / biển báo / vạch tuyến trong lúc Google Maps dẫn đường (mọi phiên bản). Xem mục 2b.
 - ⚠️ **Tìm địa điểm** — từ khoá bạn gõ và vị trí gần đúng được gửi đi để tìm địa điểm, không lưu lại. Xem mục 2d.
 - ✅ Đọc thông báo của Google Maps (chỉ Google Maps) trên máy bạn, dịch sang biểu tượng cho đồng hồ, rồi chuyển sang đồng hồ đã ghép nối.
 - 💳 NaviCast miễn phí dùng thử. Sau thời gian dùng thử, **một lần mua trong ứng dụng** sẽ mở khoá vĩnh viễn. Giao dịch do **Google Play Billing** xử lý hoàn toàn — NaviCast không bao giờ thấy, không xử lý và không lưu thông tin thẻ của bạn, và không gắn giao dịch với bất kỳ tài khoản nào của chúng tôi (chúng tôi không có tài khoản nào).
@@ -38,12 +38,12 @@ Nếu bạn chỉ có thời gian đọc 1 dòng:
 
 ## 2. Dữ liệu thu thập
 
-NaviCast **không thu thập dữ liệu cá nhân** — không tên, không tài khoản, không mã định danh thiết bị. Chỉ lượt tìm địa điểm (mục 2d) và, ở bản Ultimate, vị trí (mục 2b) rời khỏi máy bạn, và không thứ nào được lưu trên máy chủ của NaviCast. Cụ thể:
+NaviCast **không thu thập dữ liệu cá nhân** — không tên, không tài khoản, không mã định danh thiết bị. Chỉ lượt tìm địa điểm (mục 2d) và vị trí (mục 2b) rời khỏi máy bạn, và không thứ nào được lưu trên máy chủ của NaviCast. Cụ thể:
 
 | Loại dữ liệu | Có thu thập? | Ghi chú |
 |---|---|---|
 | Định danh cá nhân (tên, email, số điện thoại, ID tài khoản) | ❌ Không | App không có hệ thống tài khoản |
-| Vị trí | ⚠️ Có — chỉ bản Ultimate | Dùng cho bản đồ trực tiếp và dẫn đường độc lập; toạ độ được gửi tới các nhà cung cấp dịch vụ bản đồ. Xem mục 2b |
+| Vị trí | ⚠️ Có — tuỳ chọn, bạn tự cấp | Bản đồ trực tiếp và dẫn đường độc lập (bản Ultimate); giới hạn tốc độ, cảnh báo camera, biển báo và vạch tuyến trong lúc app dẫn đường khác đang chạy (mọi phiên bản). Toạ độ được gửi tới các nhà cung cấp dịch vụ bản đồ. Xem mục 2b |
 | Từ khoá tìm địa điểm | ⚠️ Gửi đi, không lưu | Từ khoá bạn gõ và vị trí gần đúng, để tìm địa điểm. Xem mục 2d |
 | Danh bạ, SMS, lịch sử cuộc gọi | ❌ Không | Các quyền này **không** được xin |
 | Nội dung thông báo (chữ hướng rẽ của Google Maps, địa danh) | ⚠️ Đọc tại chỗ | Chỉ dùng để vẽ biểu tượng + nhãn khoảng cách trên 1 thông báo cục bộ. **Không** lưu, không ghi nhật ký, không truyền. |
@@ -61,15 +61,26 @@ NaviCast **không thu thập dữ liệu cá nhân** — không tên, không tà
 ---
 
 
-## 2b. Vị trí — chỉ bản Ultimate
+## 2b. Vị trí
 
-Bản **Ultimate** có bản đồ trực tiếp và chế độ dẫn đường độc lập. NaviCast **chỉ** xin quyền vị trí
-chính xác **khi bạn bật tính năng đó**. Bản **Standard** và **Pro** không bao giờ xin quyền vị trí.
+NaviCast **chỉ** xin quyền vị trí **khi bạn bật một tính năng cần tới nó**, và phần chính của app —
+chuyển biểu tượng dẫn đường lên đồng hồ — vẫn chạy đầy đủ nếu bạn không cấp. Có hai tính năng như
+vậy:
 
-Vị trí được dùng để:
+**(a) Bản đồ trực tiếp và dẫn đường độc lập — bản Ultimate.** Vị trí được dùng để:
 - căn bản đồ vào vị trí hiện tại và vẽ ảnh bản đồ gửi sang đồng hồ;
 - tính tuyến đường và khoảng cách tới ngã rẽ kế tiếp;
 - đổi toạ độ thành tên địa điểm khi bạn tìm kiếm hoặc chia sẻ một địa chỉ.
+
+**(b) Giới hạn tốc độ, cảnh báo camera, biển báo và vạch tuyến trong lúc một app dẫn đường khác
+(Google Maps) đang dẫn — mọi phiên bản.** Những thứ này hiện trên bong bóng tốc độ ở màn hình điện
+thoại và/hoặc trên mặt đồng hồ. Vị trí được dùng để:
+- tính tốc độ hiện tại và so với giới hạn tốc độ của con đường;
+- đo khoảng cách còn lại tới camera tốc độ và biển báo gần nhất;
+- vẽ vạch tuyến mô phỏng hướng đi trên mặt đồng hồ.
+
+Vị trí các camera tốc độ và biển báo nằm **ngay trên điện thoại của bạn** — không có lượt hỏi nào
+ra ngoài cho việc đó.
 
 **Toạ độ của bạn được gửi tới các nhà cung cấp dịch vụ bản đồ**, chỉ để thực hiện đúng những việc
 trên, và chỉ trong lúc bạn đang dẫn đường:
@@ -79,15 +90,27 @@ trên, và chỉ trong lúc bạn đang dẫn đường:
 | Dữ liệu bản đồ | vùng bản đồ quanh bạn | tải ô bản đồ |
 | Định tuyến | điểm đi và điểm đến | tính tuyến đường |
 | Tìm địa điểm | toạ độ hoặc từ khoá tìm kiếm | tìm và đổi toạ độ thành tên địa điểm |
+| Giới hạn tốc độ | vài toạ độ gần nhất trên đoạn đường bạn đang đi | đọc giới hạn tốc độ của con đường đó |
 
 Các yêu cầu này không kèm tên, tài khoản hay mã định danh nào do NaviCast tạo ra. Như mọi dịch vụ Internet, các nhà cung cấp này nhìn thấy địa chỉ IP của bạn.
 
 Ngoài máy chủ tìm địa điểm (mục 2d), NaviCast **không có máy chủ riêng**, **không lưu lịch sử vị trí** của bạn ở đâu ngoài chính máy bạn,
-và **không dùng vị trí cho quảng cáo, phân tích hay lập hồ sơ người dùng**. Trên Android, NaviCast **không** xin
-quyền vị trí nền.
+và **không dùng vị trí cho quảng cáo, phân tích hay lập hồ sơ người dùng**.
 
-Việc lấy vị trí chỉ chạy khi bạn bấm **Bắt đầu** và dừng ngay khi bạn bấm
-**Dừng**. Tắt bản đồ, hoặc thu hồi quyền vị trí trong Cài đặt Android, là dừng hoàn toàn việc này.
+**Quyền vị trí nền ("Luôn cho phép") trên Android.** Ở trường hợp (b), chính Google Maps đang ở
+trước mặt bạn, nên NaviCast nằm ở nền — và Android chỉ cấp vị trí cho app đang ở nền khi bạn đã
+chọn "Luôn cho phép". Vì vậy NaviCast **có** xin quyền này, nhưng:
+- **tuỳ chọn** — bạn tự bấm trong Cài đặt của NaviCast; app không bao giờ tự bật, và không chặn bất
+  kỳ tính năng nào để buộc bạn cấp;
+- **chỉ dùng đúng cho việc (b)**, không dùng cho việc nào khác;
+- không cấp thì app vẫn chạy, chỉ là bạn phải mở NaviCast một lần ở đầu mỗi chuyến;
+- vị trí lấy được **không** gửi về cho chúng tôi, không ghi vào nhật ký, và không lưu lại sau khi đã
+  dùng để tính con số đang hiện trên màn hình.
+
+Việc lấy vị trí chỉ chạy khi bạn bấm **Bắt đầu** (trường hợp a), hoặc khi một app dẫn đường khác
+đang thật sự dẫn đường (trường hợp b); nó dừng ngay khi bạn bấm **Dừng** hoặc khi app kia kết thúc
+chuyến. Tắt bản đồ, tắt bong bóng tốc độ, hoặc thu hồi quyền vị trí trong Cài đặt Android, là dừng
+hoàn toàn việc này.
 
 
 ## 2c. Ứng dụng trên iPhone
@@ -144,9 +167,9 @@ NaviCast chỉ xin **đúng tối thiểu** quyền cần để hoạt động:
 | Chạy liên tục khi dẫn đường | Để Android không dừng NaviCast giữa chuyến. |
 | Mua trong ứng dụng | Để cung cấp giao dịch mua một lần mở khoá sau thời gian dùng thử. NaviCast không xử lý dữ liệu thanh toán nào. |
 
-App **KHÔNG** xin: danh bạ, SMS, micro, camera, bộ nhớ, Bluetooth, trạng thái điện thoại, hay **vị trí nền**.
+App **KHÔNG** xin: danh bạ, SMS, micro, camera, bộ nhớ, Bluetooth hay trạng thái điện thoại.
 
-App **CÓ** xin **vị trí chính xác** — chỉ bản Ultimate, và chỉ khi bạn bật bản đồ trực tiếp. Xem mục 2b.
+App **CÓ** xin **vị trí chính xác**, và **vị trí nền** ("Luôn cho phép"). Cả hai đều **tuỳ chọn** — chỉ khi bạn tự bật một tính năng cần tới nó, và không cấp thì app vẫn chạy. Xem mục 2b.
 
 Bạn có thể tắt quyền truy cập thông báo bất cứ lúc nào:
 **Cài đặt → Ứng dụng → Quyền đặc biệt → Quyền truy cập thông báo → tắt NaviCast.**
@@ -165,7 +188,7 @@ NaviCast dùng dịch vụ thanh toán của cửa hàng ứng dụng để xử
 - ✅ **Google Play Billing** — chỉ dùng để xử lý giao dịch mua một lần mở khoá ứng dụng sau thời gian dùng thử.
 - ✅ **Huawei IAP** — vai trò như Google Play Billing, cho bản cài từ AppGallery.
 - ✅ **Apple In-App Purchase** — vai trò giống Google Play Billing, cho bản iPhone.
-- ✅ **Nhà cung cấp dịch vụ bản đồ** — bản Ultimate trên Android và bản iPhone, dùng cho ô bản đồ, định tuyến và tìm địa điểm. Các dịch vụ này nhận toạ độ của bạn như nêu ở mục 2b.
+- ✅ **Nhà cung cấp dịch vụ bản đồ** — bản Ultimate trên Android, bản iPhone, và phép đọc giới hạn tốc độ (mọi phiên bản). Dùng cho ô bản đồ, định tuyến, giới hạn tốc độ và tìm địa điểm. Các dịch vụ này nhận toạ độ của bạn như nêu ở mục 2b.
 - ✅ **Cloudflare** — nhà cung cấp mạng đứng trước máy chủ tìm địa điểm của NaviCast. Xem mục 2d.
 
 **Google Play Billing.** Khi bạn chọn mua, NaviCast chuyển bạn sang ứng dụng Google Play Store; Play Store thu thập và xử lý thanh toán hoàn toàn ở phía họ. NaviCast chỉ biết việc mở khoá có thành công hay không — không bao giờ nhận số thẻ, địa chỉ thanh toán hay phương tiện thanh toán. Việc Google xử lý dữ liệu thanh toán đó tuân theo **Chính sách Bảo mật của Google** (https://policies.google.com/privacy), không phải của chúng tôi.
@@ -188,7 +211,7 @@ Cụ thể:
 - Không chia sẻ với analytics provider.
 - Không chia sẻ với cơ quan thực thi pháp luật (chúng tôi không có dữ liệu để cung cấp).
 
-Ngoại lệ thứ nhất là **vị trí ở bản Ultimate**: trong lúc bạn dẫn đường, toạ độ được gửi tới các nhà cung cấp dịch vụ bản đồ nêu ở mục 2b để nhận về ô bản đồ, tuyến đường và tên địa điểm. Các dịch vụ này do bên thứ ba vận hành theo chính sách riêng của họ. Chúng tôi chỉ gửi đúng toạ độ và từ khoá cần cho yêu cầu đó — không kèm mã định danh, tài khoản, hay nội dung thông báo. Lượt tìm địa điểm, ở mọi phiên bản, đi qua máy chủ tìm kiếm riêng của NaviCast, và máy chủ này không giữ lại chúng (mục 2d).
+Ngoại lệ thứ nhất là **vị trí** (mục 2b): trong lúc bạn đang dẫn đường — bằng chính NaviCast, hoặc bằng một app dẫn đường khác khi bạn đã bật phần số liệu tốc độ — toạ độ được gửi tới các nhà cung cấp dịch vụ bản đồ nêu ở mục 2b để nhận về ô bản đồ, tuyến đường và tên địa điểm. Các dịch vụ này do bên thứ ba vận hành theo chính sách riêng của họ. Chúng tôi chỉ gửi đúng toạ độ và từ khoá cần cho yêu cầu đó — không kèm mã định danh, tài khoản, hay nội dung thông báo. Lượt tìm địa điểm, ở mọi phiên bản, đi qua máy chủ tìm kiếm riêng của NaviCast, và máy chủ này không giữ lại chúng (mục 2d).
 
 Ngoại lệ thứ hai là **xử lý thanh toán**: nếu bạn mua hàng, giao dịch diễn ra trực tiếp giữa bạn và cửa hàng ứng dụng (**Google Play**, **AppGallery** hoặc **Apple**), theo chính sách bảo mật riêng của cửa hàng đó. NaviCast không nhận và không chuyển tiếp dữ liệu thanh toán đó — chúng tôi chỉ biết việc mở khoá có thành công hay không.
 
