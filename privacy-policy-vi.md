@@ -63,10 +63,34 @@ NaviCast **không thu thập dữ liệu cá nhân** — không tên, không tà
 ---
 
 
-## 2b. Vị trí — chỉ bản Ultimate
+## 2b. Vị trí
+
+NaviCast dùng vị trí cho hai việc riêng biệt. Hai việc này độc lập với nhau: bạn có thể dùng việc
+này mà không dùng việc kia, và mỗi việc tắt được riêng.
+
+### Việc 1 — cảnh báo giới hạn tốc độ, camera và biển báo (mọi phiên bản)
+
+Trong lúc **Google Maps** đang dẫn đường, NaviCast đo khoảng cách từ chỗ bạn đứng tới camera tốc độ
+kế tiếp, biển báo kế tiếp và giới hạn tốc độ hiện hành, rồi hiện cảnh báo lên đồng hồ hoặc trên bong
+bóng tốc độ ngay màn hình.
+
+NaviCast **chỉ** bật vị trí cho việc này khi cả ba điều sau cùng đúng:
+
+- có một app dẫn đường khác (Google Maps) đang dẫn đường;
+- phần dẫn đường **của chính NaviCast** đang **không** chạy; và
+- có chỗ để hiện kết quả — bong bóng tốc độ đang bật, hoặc có app NaviCast trên đồng hồ đã ghép nối.
+
+Chỉ cần một trong ba điều không còn đúng, NaviCast ngừng đọc vị trí.
+
+**Với việc này, toạ độ của bạn không bao giờ rời khỏi điện thoại.** Camera và biển báo lấy từ kho dữ
+liệu tải sẵn trên máy. Để chọn đúng kho, NaviCast tự xác định bạn đang ở nước nào **ngay trên máy**,
+rồi hỏi máy chủ cảnh báo của chúng tôi kho của nước đó: yêu cầu ấy chỉ kèm **mã nước** — không kèm
+toạ độ, và không kèm bất cứ thứ gì nhận ra được bạn.
+
+### Việc 2 — bản đồ trực tiếp và dẫn đường độc lập (bản Ultimate)
 
 Bản **Ultimate** có bản đồ trực tiếp và chế độ dẫn đường độc lập. NaviCast **chỉ** xin quyền vị trí
-chính xác **khi bạn bật tính năng đó**. Bản **Standard** và **Pro** không bao giờ xin quyền vị trí.
+chính xác cho việc này **khi bạn bật tính năng đó**.
 
 Vị trí được dùng để:
 - căn bản đồ vào vị trí hiện tại và vẽ ảnh bản đồ gửi sang đồng hồ;
@@ -85,11 +109,34 @@ trên, và chỉ trong lúc bạn đang dẫn đường:
 Các yêu cầu này không kèm tên, tài khoản hay mã định danh nào do NaviCast tạo ra. Như mọi dịch vụ Internet, các nhà cung cấp này nhìn thấy địa chỉ IP của bạn.
 
 Ngoài máy chủ tìm địa điểm (mục 2d), NaviCast **không có máy chủ riêng**, **không lưu lịch sử vị trí** của bạn ở đâu ngoài chính máy bạn,
-và **không dùng vị trí cho quảng cáo, phân tích hay lập hồ sơ người dùng**. Trên Android, NaviCast **không** xin
-quyền vị trí nền.
+và **không dùng vị trí cho quảng cáo, phân tích hay lập hồ sơ người dùng**.
 
-Việc lấy vị trí chỉ chạy khi bạn bấm **Bắt đầu** và dừng ngay khi bạn bấm
-**Dừng**. Tắt bản đồ, hoặc thu hồi quyền vị trí trong Cài đặt Android, là dừng hoàn toàn việc này.
+Với bản đồ trực tiếp và dẫn đường độc lập, việc lấy vị trí chỉ chạy khi bạn bấm **Bắt đầu** và dừng
+ngay khi bạn bấm **Dừng**. Tắt bản đồ, hoặc thu hồi quyền vị trí trong Cài đặt Android, là dừng hoàn
+toàn việc này.
+
+### Vì sao NaviCast xin quyền vị trí "mọi lúc" (vị trí nền)
+
+Từ Android 10 trở lên, NaviCast xin thêm quyền **vị trí nền**
+(`ACCESS_BACKGROUND_LOCATION`), vì **việc 1** ở trên diễn ra trong lúc **Google Maps** đang chiếm
+màn hình — NaviCast nằm ở nền suốt cả chuyến, mà các cảnh báo cần một phép đo vị trí mới khoảng mỗi
+2,5 giây.
+
+Chúng tôi cũng dùng cách **không cần** quyền này — một dịch vụ nền loại `location` — và vẫn giữ nó.
+Nhưng Android chỉ cho dịch vụ ấy tiếp tục đọc vị trí nếu nó được bật **lúc NaviCast còn đang hiển
+thị trên màn hình**. Trên thực tế, điều đó có nghĩa bạn phải mở NaviCast một lần trước mỗi chuyến;
+nếu quên, cảnh báo im lặng tắt mà không có dấu hiệu nào giải thích. Quyền vị trí nền là thứ giúp
+cảnh báo chạy mà bạn không phải nhớ việc đó.
+
+Quyền này là **không bắt buộc**:
+
+- NaviCast xin một lần, và bạn có thể từ chối.
+- Bạn có thể thu hồi bất cứ lúc nào trong **Cài đặt Android → Ứng dụng → NaviCast → Quyền → Vị trí**.
+- Mọi thứ khác — chuyển biểu tượng hướng rẽ, khoảng cách và tên đường sang đồng hồ — vẫn chạy y như
+  trước. Chỉ phần cảnh báo ở việc 1 là dừng.
+
+Vị trí nền **không bao giờ** được dùng cho quảng cáo, phân tích, lập hồ sơ người dùng hay lưu lịch
+sử vị trí; toạ độ nó tạo ra chỉ dùng ngay trên máy, đúng như mô tả ở việc 1.
 
 
 ## 2c. Ứng dụng trên iPhone
@@ -149,10 +196,10 @@ NaviCast chỉ xin **đúng tối thiểu** quyền cần để hoạt động:
 | Đăng thông báo (Android 13+) | Để tạo 1 thông báo cục bộ chứa biểu tượng hướng rẽ; ứng dụng đồng hành của đồng hồ sẽ chuyển lên đồng hồ. |
 | Chạy liên tục khi dẫn đường | Để Android không dừng NaviCast giữa chuyến. |
 | Mua trong ứng dụng | Để cung cấp giao dịch mua một lần mở khoá sau thời gian dùng thử. NaviCast không xử lý dữ liệu thanh toán nào. |
+| Vị trí chính xác | Cho cảnh báo giới hạn tốc độ, camera và biển báo, và cho bản đồ trực tiếp bản Ultimate. Không bắt buộc — xem mục 2b. |
+| Vị trí nền (Android 10+) | Để các cảnh báo đó tiếp tục chạy trong lúc Google Maps chiếm màn hình. Không bắt buộc; từ chối thì chỉ phần cảnh báo dừng — xem mục 2b. |
 
-App **KHÔNG** xin: danh bạ, SMS, micro, camera, bộ nhớ, Bluetooth, trạng thái điện thoại, hay **vị trí nền**.
-
-App **CÓ** xin **vị trí chính xác** — chỉ bản Ultimate, và chỉ khi bạn bật bản đồ trực tiếp. Xem mục 2b.
+App **KHÔNG** xin: danh bạ, SMS, micro, camera, bộ nhớ, Bluetooth hay trạng thái điện thoại.
 
 Bạn có thể tắt quyền truy cập thông báo bất cứ lúc nào:
 **Cài đặt → Ứng dụng → Quyền đặc biệt → Quyền truy cập thông báo → tắt NaviCast.**

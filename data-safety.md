@@ -41,7 +41,18 @@ once per trip, to look up its coordinates and draw your route on the watch.**
 2. **Precise location — Ultimate tier only.** Its live map and standalone navigation read precise location once you
    enable that feature, and send coordinates to map service providers for map tiles, routing and place search. Under
    Google's definition, data transmitted off the device is *collected*; these providers are third parties, so
-   *shared* is declared as well. Optional. No background location. The Standard and Pro tiers never request location.
+   *shared* is declared as well. Optional.
+3. **The destination name — Ultimate tier only, while relaying navigation.** NaviCast reads the destination name from
+   the notification and sends **that name alone** to the place-search service, once per trip, to look up its
+   coordinates and draw the route on your watch. Nothing else from the notification is sent, and the name is not
+   stored.
+
+**Location read on the device but NOT transmitted — all tiers.** NaviCast also reads precise location, including
+**background location** on Android 10 and later, for the speed-limit, speed-camera and road-sign warnings it shows on
+your watch while Google Maps is navigating. Those coordinates are used **on the device only** and are **not collected
+and not shared** under Google's definitions: the cameras and signs come from a data pack already on the device, and the
+request that fetches the right pack carries the **country code only**. This permission is optional — refusing it stops
+only these warnings. See *Privacy Policy, section 2b*.
 
 NaviCast keeps no location history and no search history off the device.
 
@@ -87,6 +98,11 @@ name alone on the Ultimate tier while relaying.
 
 Precise location on the Ultimate tier is unchanged: it goes to the map service providers while you
 navigate, as before.
+
+**Background location (Android 10+, all tiers)** is declared in the manifest and requested at runtime, but the
+coordinates it produces are **never transmitted**: they drive the speed-limit, speed-camera and road-sign warnings on
+the device. In the Play declaration this adds no data type — nothing leaves the device for it — but it does require the
+separate *Background location access* form, with the demonstration video.
 
 → Collected: **app activity** (search terms) and **location** — for **App functionality** only, encrypted in transit,
 not stored. Shared: **precise location on the Ultimate tier** only, with map service providers. Every other data type:

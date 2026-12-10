@@ -63,10 +63,35 @@ NaviCast collects **no personal data** — no name, account or device identifier
 ---
 
 
-## 2b. Location — Ultimate tier only
+## 2b. Location
+
+NaviCast uses location for two separate purposes. They are independent: you can have either one
+without the other, and each can be switched off on its own.
+
+### Purpose 1 — speed limit, speed-camera and road-sign warnings (all tiers)
+
+While **Google Maps** is guiding a trip, NaviCast measures how far you are from the next speed
+camera, the next road sign and the current speed limit, and shows the warning on your watch or in
+the on-screen speed bubble.
+
+NaviCast turns location on for this **only** when all of the following are true at the same time:
+
+- an external navigation app (Google Maps) is actively navigating;
+- NaviCast's own navigation is **not** running; and
+- there is somewhere to show the result — the speed bubble is on, or a NaviCast watch app is
+  installed on a paired watch.
+
+When any of those stops being true, NaviCast stops reading location.
+
+**For this purpose your coordinates never leave your phone.** The cameras and signs come from a
+data pack stored on your device. To choose the right pack, NaviCast works out which country you are
+in **on the device**, then asks our warning server for that country's pack: that request carries
+the **country code only** — never your coordinates, and never anything that identifies you.
+
+### Purpose 2 — live map and standalone navigation (Ultimate tier)
 
 The **Ultimate** tier adds a live map and a standalone navigation mode. NaviCast requests precise
-location **only when you turn that feature on**. The **Standard** and **Pro** tiers never request location.
+location for this **only when you turn that feature on**.
 
 Location is used to:
 - centre the map on where you are, and render the map image sent to your watch;
@@ -85,12 +110,34 @@ you are actively navigating:
 These requests do not carry your name, an account or any identifier created by NaviCast. Like any internet service, these providers can see your IP address.
 
 Apart from the place-search server (section 2d), NaviCast has **no server of its own**, keeps **no location history** anywhere but on your device,
-and **never uses location for advertising, analytics, or profiling**. On Android, NaviCast does **not** request
-background location access.
+and **never uses location for advertising, analytics, or profiling**.
 
-Location runs only after you press **Start** and stops the moment you
-press **Stop**. Turning the map off, or revoking the location permission in Android Settings, ends
-this completely.
+For the live map and standalone navigation, location runs only after you press **Start** and stops
+the moment you press **Stop**. Turning the map off, or revoking the location permission in Android
+Settings, ends this completely.
+
+### Why NaviCast asks for location "all the time" (background location)
+
+On Android 10 and later, NaviCast requests **background location**
+(`ACCESS_BACKGROUND_LOCATION`), because purpose 1 above happens while **Google Maps** is the app on
+your screen — NaviCast is in the background for the whole trip, and the warnings need a fresh
+position about every 2.5 seconds.
+
+We also use the approach that does not need this permission — a foreground service of the
+`location` type — and we keep it. But Android only lets that service keep reading location if it
+was started **while NaviCast was visible on screen**. In practice that means opening NaviCast once
+before every trip; if you forget, the warnings go silent with nothing on screen to explain why.
+Background location is what makes them work without you having to remember.
+
+This permission is **optional**:
+
+- NaviCast asks for it once, and you can refuse.
+- You can revoke it at any time in **Android Settings → Apps → NaviCast → Permissions → Location**.
+- Everything else — forwarding turn icons, distance and street names to your watch — keeps working
+  exactly as before. Only the warnings in purpose 1 stop.
+
+Background location is **never** used for advertising, analytics, profiling or location history, and
+the coordinates it produces are used on the device only, as described in purpose 1.
 
 
 ## 2c. The iPhone app
@@ -154,10 +201,10 @@ NaviCast requests **only** the minimum permissions needed to do its job:
 | Post notifications (Android 13+) | To create a local notification with the turn icon, which your watch's companion app forwards to your watch. |
 | Keep running during navigation | So Android does not stop NaviCast partway through a trip. |
 | In-app purchase | To offer the one-time purchase that unlocks the app after the free trial. No payment data is handled by NaviCast. |
+| Precise location | For the speed-limit, speed-camera and road-sign warnings, and for the Ultimate live map. Optional — see section 2b. |
+| Background location (Android 10+) | So those warnings keep working while Google Maps is the app on your screen. Optional, and refusing it stops only the warnings — see section 2b. |
 
-We do **not** request: contacts, SMS, microphone, camera, storage, Bluetooth, phone state, or **background location**.
-
-We **do** request **precise location** — Ultimate tier only, and only once you enable the live map. See section 2b.
+We do **not** request: contacts, SMS, microphone, camera, storage, Bluetooth or phone state.
 
 You can revoke notification access at any time:
 **Settings → Apps → Special access → Notification access → toggle NaviCast off.**
