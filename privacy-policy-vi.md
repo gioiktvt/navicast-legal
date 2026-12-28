@@ -10,7 +10,7 @@ lang: vi
 **Tên ứng dụng**: NaviCast
 **Nhà phát triển**: Tri Tue Viet (Tran Van Gioi) (gioitv86@gmail.com)
 **Ngày hiệu lực**: 2026-05-08
-**Cập nhật lần cuối**: 2026-12-10
+**Cập nhật lần cuối**: 2026-12-28
 
 ---
 
@@ -18,20 +18,21 @@ lang: vi
 
 **Bạn dùng iPhone? Hãy đọc mục 2c.** Phần tóm tắt này nói về bản Android.
 
-NaviCast là ứng dụng Android đi kèm điện thoại, chuyển biểu tượng dẫn đường (rẽ trái, rẽ phải, vòng xuyến…) từ Google Maps lên đồng hồ thông minh đã ghép nối. Hỗ trợ đồng hồ Huawei và Amazfit.
+NaviCast là ứng dụng Android đi kèm điện thoại, chuyển biểu tượng dẫn đường (rẽ trái, rẽ phải, vòng xuyến…) từ Google Maps lên đồng hồ thông minh đã ghép nối. Hỗ trợ đồng hồ và vòng tay Huawei, Amazfit và Xiaomi.
 
 **Nội dung thông báo — chữ hướng rẽ, địa chỉ, thời gian tới nơi, tên địa điểm mà NaviCast đọc — không bao giờ được thu thập hay lưu trữ, và nằm lại trên thiết bị của bạn, trừ đúng một trường hợp nêu ngay dưới đây.** Nó được xử lý cục bộ rồi bỏ đi.
 
 Trường hợp ấy **chỉ có ở bản Ultimate**. Trong lúc NaviCast chuyển tiếp dẫn đường từ app bản đồ của bạn, nó đọc **tên điểm đến** và gửi **đúng cái tên ấy** — không gửi thêm gì khác từ thông báo — tới máy chủ tìm địa điểm nêu ở mục 2d, **một lần mỗi chuyến**, để tra ra toạ độ mà vẽ tuyến đường lên mặt đồng hồ. Tên ấy không được lưu lại.
 
-Có ba thứ có thể rời khỏi điện thoại: **từ khoá bạn gõ khi tìm địa điểm**, kèm vị trí gần đúng (mọi phiên bản, mục 2d); **vị trí** ở bản Ultimate khi bạn bật bản đồ trực tiếp (mục 2b); và, ở bản Ultimate trong lúc NaviCast chuyển tiếp dẫn đường, **tên điểm đến đọc được từ thông báo** (mục 2d). Không thứ nào trong ba được lưu trên máy chủ của NaviCast.
+Có năm thứ có thể rời khỏi điện thoại: **từ khoá bạn gõ khi tìm địa điểm**, kèm vị trí gần đúng (mọi phiên bản, mục 2d); **vị trí** ở bản Ultimate khi bạn bật bản đồ trực tiếp (mục 2b); **một vệt ngắn toạ độ gần nhất** để tra giới hạn tốc độ khi Google Maps đang dẫn đường (mọi phiên bản, mục 2b); ở bản Ultimate trong lúc NaviCast chuyển tiếp dẫn đường, **tên điểm đến đọc được từ thông báo** (mục 2d); và, chỉ khi chính bạn bấm nút, **địa chỉ bạn đóng góp** (mục 2e). Chỉ thứ cuối cùng được lưu trên máy chủ của NaviCast, và không kèm gì nhận ra được bạn.
 
 Nếu bạn chỉ có thời gian đọc 1 dòng:
 - ❌ Không có tài khoản, không cần đăng nhập.
 - ❌ Không có analytics, không có tracking, không có quảng cáo.
 - ⚠️ Nội dung thông báo (chữ, địa điểm, ETA, tên đường) nằm lại trên thiết bị và **không bao giờ được lưu lên máy chủ** — trừ một trường hợp ở bản Ultimate: tên điểm đến. Xem mục 2d.
 - ❌ Không truy cập danh bạ, micro, camera, SMS hay bộ nhớ.
-- ⚠️ **Vị trí** — chỉ bản Ultimate, và chỉ khi bạn bật bản đồ trực tiếp. Xem mục 2b.
+- ⚠️ **Vị trí** — gửi tới dịch vụ bản đồ cho bản đồ trực tiếp (bản Ultimate) và để tra giới hạn tốc độ (mọi phiên bản, tắt được). Xem mục 2b.
+- ⚠️ **Địa chỉ đóng góp** — chỉ lưu khi bạn chủ động gửi. Xem mục 2e.
 - ⚠️ **Tìm địa điểm** — từ khoá bạn gõ và vị trí gần đúng được gửi đi để tìm địa điểm, không lưu lại. Xem mục 2d.
 - ✅ Đọc thông báo của Google Maps (chỉ Google Maps) trên máy bạn, dịch sang biểu tượng cho đồng hồ, rồi chuyển sang đồng hồ đã ghép nối.
 - 💳 NaviCast miễn phí dùng thử. Sau thời gian dùng thử, **một lần mua trong ứng dụng** sẽ mở khoá vĩnh viễn. Giao dịch do **Google Play Billing** xử lý hoàn toàn — NaviCast không bao giờ thấy, không xử lý và không lưu thông tin thẻ của bạn, và không gắn giao dịch với bất kỳ tài khoản nào của chúng tôi (chúng tôi không có tài khoản nào).
@@ -40,18 +41,19 @@ Nếu bạn chỉ có thời gian đọc 1 dòng:
 
 ## 2. Dữ liệu thu thập
 
-NaviCast **không thu thập dữ liệu cá nhân** — không tên, không tài khoản, không mã định danh thiết bị. Chỉ lượt tìm địa điểm (mục 2d) và, ở bản Ultimate, vị trí (mục 2b) rời khỏi máy bạn, và không thứ nào được lưu trên máy chủ của NaviCast. Cụ thể:
+NaviCast **không thu thập dữ liệu cá nhân** — không tên, không tài khoản, không mã định danh thiết bị. Chỉ lượt tìm địa điểm và tên điểm đến khi chuyển tiếp dẫn đường (mục 2d), vị trí (mục 2b) và địa chỉ bạn chủ động đóng góp (mục 2e) rời khỏi máy bạn. Trong số đó, máy chủ của NaviCast chỉ lưu địa chỉ đóng góp. Cụ thể:
 
 | Loại dữ liệu | Có thu thập? | Ghi chú |
 |---|---|---|
 | Định danh cá nhân (tên, email, số điện thoại, ID tài khoản) | ❌ Không | App không có hệ thống tài khoản |
-| Vị trí | ⚠️ Có — chỉ bản Ultimate | Dùng cho bản đồ trực tiếp và dẫn đường độc lập; toạ độ được gửi tới các nhà cung cấp dịch vụ bản đồ. Xem mục 2b |
+| Vị trí | ⚠️ Có | Bản đồ trực tiếp và dẫn đường độc lập (bản Ultimate), và tra giới hạn tốc độ khi Google Maps đang dẫn đường (mọi phiên bản); toạ độ được gửi tới các nhà cung cấp dịch vụ bản đồ. Xem mục 2b |
+| Địa chỉ bạn đóng góp | ⚠️ Có lưu, chỉ khi bạn gửi | Địa chỉ, toạ độ và ngày gửi. Không gắn với bạn. Xem mục 2e |
 | Từ khoá tìm địa điểm | ⚠️ Gửi đi, không lưu | Từ khoá bạn gõ và vị trí gần đúng, để tìm địa điểm. Xem mục 2d |
 | Danh bạ, SMS, lịch sử cuộc gọi | ❌ Không | Các quyền này **không** được xin |
 | Nội dung thông báo (chữ hướng rẽ của Google Maps, địa danh) | ⚠️ Đọc trên thiết bị | Chỉ dùng để vẽ biểu tượng + nhãn khoảng cách trên 1 thông báo cục bộ. **Không** lưu, không ghi nhật ký. Không truyền đi đâu, trừ tên điểm đến ở bản Ultimate khi đang chuyển tiếp dẫn đường — xem mục 2d. |
 | Định danh thiết bị (IMEI, advertising ID) | ❌ Không | App **không** đọc device IDs |
 | Báo cáo lỗi, phân tích, chẩn đoán | ❌ Không | NaviCast không có công cụ báo lỗi hay phân tích nào |
-| File, ảnh, media | ❌ Không | App **không** xin quyền bộ nhớ |
+| File, ảnh, media | ❌ Không | App **không** xin quyền bộ nhớ. Với đồng hồ Xiaomi, NaviCast chỉ đọc đúng tệp hoặc thư mục Mi Fitness do bạn tự chọn. Xem mục 2f |
 | Thông tin thanh toán / thẻ | ❌ Không | Giao dịch mua một lần do **Google Play Billing** xử lý. NaviCast không bao giờ nhận số thẻ, địa chỉ thanh toán hay bất kỳ dữ liệu phương tiện thanh toán nào. |
 | Trạng thái mua hàng | ⚠️ Chỉ trên máy | Sau khi mua, NaviCast lưu một cờ "đã mở khoá" cục bộ và hỏi Google Play để xác nhận quyền. Cờ này không phải dữ liệu cá nhân và không được gửi cho chúng tôi (không máy chủ nào của NaviCast nhận cờ này). |
 
@@ -82,7 +84,13 @@ NaviCast **chỉ** bật vị trí cho việc này khi cả ba điều sau cùng
 
 Chỉ cần một trong ba điều không còn đúng, NaviCast ngừng đọc vị trí.
 
-**Với việc này, toạ độ của bạn không bao giờ rời khỏi điện thoại.** Camera và biển báo lấy từ kho dữ
+**Giới hạn tốc độ — việc này có gửi toạ độ.** Để biết giới hạn tốc độ của con đường bạn đang đi,
+NaviCast gửi một vệt ngắn các toạ độ gần nhất và loại phương tiện tới một dịch vụ bản đồ công cộng,
+từng lúc trong khi bạn di chuyển. Yêu cầu này không kèm tên, tài khoản, điểm đến hay nội dung thông
+báo. Như mọi dịch vụ Internet, dịch vụ ấy nhìn thấy địa chỉ IP của bạn. NaviCast không lưu lại các
+toạ độ này. Muốn dừng, hãy tắt **Hiện giới hạn tốc độ** trong Cài đặt.
+
+**Camera và biển báo — toạ độ nằm lại trên điện thoại.** Hai thứ này lấy từ kho dữ
 liệu tải sẵn trên máy. Để chọn đúng kho, NaviCast tự xác định bạn đang ở nước nào **ngay trên máy**,
 rồi hỏi máy chủ cảnh báo của chúng tôi kho của nước đó: yêu cầu ấy chỉ kèm **mã nước** — không kèm
 toạ độ, và không kèm bất cứ thứ gì nhận ra được bạn.
@@ -104,12 +112,17 @@ trên, và chỉ trong lúc bạn đang dẫn đường:
 |---|---|---|
 | Dữ liệu bản đồ | vùng bản đồ quanh bạn | tải ô bản đồ |
 | Định tuyến | điểm đi và điểm đến | tính tuyến đường |
+| Giới hạn tốc độ | một vệt ngắn toạ độ gần nhất | tìm con đường bạn đang đi và giới hạn tốc độ của nó |
 | Tìm địa điểm | toạ độ hoặc từ khoá tìm kiếm | tìm và đổi toạ độ thành tên địa điểm |
 
 Các yêu cầu này không kèm tên, tài khoản hay mã định danh nào do NaviCast tạo ra. Như mọi dịch vụ Internet, các nhà cung cấp này nhìn thấy địa chỉ IP của bạn.
 
-Ngoài máy chủ tìm địa điểm (mục 2d), NaviCast **không có máy chủ riêng**, **không lưu lịch sử vị trí** của bạn ở đâu ngoài chính máy bạn,
+Máy chủ của NaviCast phục vụ tìm địa điểm (mục 2d), địa chỉ đóng góp (mục 2e), kho dữ liệu camera và biển báo, và
+tải ứng dụng đồng hồ. NaviCast **không lưu lịch sử vị trí** của bạn ở đâu ngoài chính máy bạn,
 và **không dùng vị trí cho quảng cáo, phân tích hay lập hồ sơ người dùng**.
+
+Khi bạn xem bản đồ, máy chủ của NaviCast nhận vùng bản đồ đang hiển thị để trả về tên các địa điểm ở đó. Máy chủ không ghi
+lại ai đã xem vùng nào. Danh sách địa điểm của mỗi vùng được giữ tạm tối đa 14 ngày để tải nhanh hơn, không gắn với bạn.
 
 Với bản đồ trực tiếp và dẫn đường độc lập, việc lấy vị trí chỉ chạy khi bạn bấm **Bắt đầu** và dừng
 ngay khi bạn bấm **Dừng**. Tắt bản đồ, hoặc thu hồi quyền vị trí trong Cài đặt Android, là dừng hoàn
@@ -136,7 +149,8 @@ Quyền này là **không bắt buộc**:
   trước. Chỉ phần cảnh báo ở việc 1 là dừng.
 
 Vị trí nền **không bao giờ** được dùng cho quảng cáo, phân tích, lập hồ sơ người dùng hay lưu lịch
-sử vị trí; toạ độ nó tạo ra chỉ dùng ngay trên máy, đúng như mô tả ở việc 1.
+sử vị trí; toạ độ nó tạo ra chỉ dùng cho việc 1: ngay trên máy với camera và biển báo, và gửi tới dịch
+vụ bản đồ để tra giới hạn tốc độ, đúng như mô tả ở đó.
 
 
 ## 2c. Ứng dụng trên iPhone
@@ -149,8 +163,8 @@ mọi nội dung về đọc thông báo Google Maps trong chính sách này ch�
 - **Vị trí và tên địa điểm bạn tìm được gửi tới các dịch vụ bản đồ nêu ở mục 2b**, chỉ để vẽ bản đồ, tính
   tuyến, tìm địa điểm và đọc giới hạn tốc độ. Lượt tìm địa điểm được xử lý như
   nêu ở mục 2d. NaviCast không lưu lịch sử chuyến đi.
-- **Bluetooth** chỉ dùng để gửi chỉ đường sang đồng hồ HUAWEI đã ghép đôi của chính bạn, qua kết nối đồng
-  hồ do ứng dụng HUAWEI Sức khỏe quản lý.
+- **Bluetooth** chỉ dùng để nối với đồng hồ đã ghép đôi của chính bạn: đồng hồ HUAWEI qua kết nối do ứng
+  dụng HUAWEI Sức khỏe quản lý, còn đồng hồ và vòng tay Xiaomi thì nối trực tiếp (mục 2f).
 - **Thông báo** là tuỳ chọn. Khi app đồng hồ không chạy, mỗi khúc rẽ được đăng thành thông báo cục bộ
   thường (khoảng cách và tên đường), iOS tự chuyển sang đồng hồ đã ghép đôi. Không gửi lên máy chủ nào, và
   bạn tắt được trong Cài đặt.
@@ -170,7 +184,7 @@ Từ bản iPhone 1.0.4 và bản Android 1.0.35, NaviCast tìm địa điểm q
   đường từ app bản đồ, nó đọc tên điểm đến và gửi đúng cái tên ấy, một lần mỗi chuyến, để tra ra toạ độ mà vẽ
   tuyến đường lên mặt đồng hồ. Không gửi thêm gì khác từ thông báo, và tên ấy không được lưu lại. Thiếu bước
   này thì tuyến trên đồng hồ chỉ còn đoán theo hướng xe đang đi.
-- **Những gì không giữ lại**: máy chủ **không lưu và không ghi nhật ký** từ khoá tìm kiếm, toạ độ hay địa chỉ
+- **Những gì không giữ lại**: với lượt tìm địa điểm, máy chủ **không lưu và không ghi nhật ký** từ khoá tìm kiếm, toạ độ hay địa chỉ
   IP.
 - **Chống lạm dụng**: máy chủ dùng dịch vụ xác thực ứng dụng của Apple, Google hoặc Huawei để chỉ ứng dụng NaviCast thật
   mới dùng được máy chủ. Dữ liệu kỹ thuật của dịch vụ này không chứa và không gắn với tên, tài khoản, từ khoá tìm kiếm, vị
@@ -180,6 +194,36 @@ Từ bản iPhone 1.0.4 và bản Android 1.0.35, NaviCast tìm địa điểm q
 - Máy chủ đặt sau **Cloudflare**, đơn vị chuyển tải và bảo vệ kết nối; như mọi nhà cung cấp mạng, Cloudflare
   nhìn thấy địa chỉ IP của bạn, theo chính sách bảo mật riêng của họ (https://www.cloudflare.com/privacypolicy/).
 - Lượt tìm cũng có thể được gửi thẳng tới các nhà cung cấp dịch vụ tìm địa điểm nêu ở mục 2b.
+
+
+## 2e. Địa chỉ bạn đóng góp
+
+*Có trên bản iPhone và bản Android (từ 1.0.59), và chỉ dùng cho địa chỉ ở Việt Nam.*
+
+Khi dữ liệu bản đồ thiếu một số nhà và bạn tự đặt ghim vào đúng chỗ hoặc xác nhận vị trí ước lượng, hay khi bạn chia sẻ liên kết bản đồ tới một
+địa chỉ có số nhà, NaviCast có thể hỏi bạn có muốn đóng góp vị trí đúng không. **Không có gì được gửi đi nếu bạn không bấm nút.**
+
+- **Những gì được gửi và lưu**: tên đường và số nhà, toạ độ, bạn đã đặt ghim, xác nhận vị trí ước lượng hay chia sẻ liên kết, và ngày gửi
+  (không có giờ phút).
+- **Những gì không lưu**: tên, tài khoản, địa chỉ IP hay mã thiết bị của bạn. Một mã một chiều, khác nhau ở mỗi
+  địa chỉ, giúp máy chủ đếm có bao nhiêu người khác nhau cùng xác nhận một địa chỉ.
+- **Dùng để làm gì**: khi đủ nhiều người xác nhận cùng một vị trí, vị trí ấy được hiện cho người khác tìm địa
+  chỉ đó.
+- Xin đừng đóng góp địa chỉ mà bạn muốn giữ riêng.
+
+
+## 2f. Đồng hồ và vòng tay Xiaomi
+
+Kết nối đồng hồ hoặc vòng tay Xiaomi là tuỳ chọn. Nếu bạn thiết lập:
+
+- **Khoá ghép đôi**: đồng hồ chỉ nhận ứng dụng nào biết khoá ghép đôi của nó. NaviCast đọc khoá này từ tệp hoặc
+  thư mục Mi Fitness **do chính bạn chọn**. Khoá chỉ nằm trên điện thoại của bạn, chỉ dùng để nối với đồng hồ,
+  và không bao giờ được gửi cho chúng tôi hay ai khác. Khoá bị xoá khi bạn chọn quên đồng hồ trong NaviCast hoặc
+  gỡ ứng dụng.
+- **Ứng dụng đồng hồ**: NaviCast tải ứng dụng đồng hồ từ máy chủ của chúng tôi rồi cài qua Bluetooth. Yêu cầu tải
+  không kèm thông tin nào về đồng hồ hay khoá của bạn.
+- **Đồng hồ nhận được gì**: hướng rẽ, khoảng cách, tên đường, giờ tới nơi, cảnh báo và, nếu bạn bật bản đồ, ảnh
+  bản đồ. Dữ liệu này đi thẳng từ điện thoại sang đồng hồ.
 
 ---
 
@@ -196,10 +240,11 @@ NaviCast chỉ xin **đúng tối thiểu** quyền cần để hoạt động:
 | Đăng thông báo (Android 13+) | Để tạo 1 thông báo cục bộ chứa biểu tượng hướng rẽ; ứng dụng đồng hành của đồng hồ sẽ chuyển lên đồng hồ. |
 | Chạy liên tục khi dẫn đường | Để Android không dừng NaviCast giữa chuyến. |
 | Mua trong ứng dụng | Để cung cấp giao dịch mua một lần mở khoá sau thời gian dùng thử. NaviCast không xử lý dữ liệu thanh toán nào. |
+| Bluetooth / Thiết bị ở gần | Để nối với đồng hồ hoặc vòng tay Xiaomi đã ghép đôi, cài ứng dụng NaviCast lên đó và gửi chỉ đường. Không dùng để định vị bạn. Không bắt buộc — xem mục 2f. |
 | Vị trí chính xác | Cho cảnh báo giới hạn tốc độ, camera và biển báo, và cho bản đồ trực tiếp bản Ultimate. Không bắt buộc — xem mục 2b. |
 | Vị trí nền (Android 10+) | Để các cảnh báo đó tiếp tục chạy trong lúc Google Maps chiếm màn hình. Không bắt buộc; từ chối thì chỉ phần cảnh báo dừng — xem mục 2b. |
 
-App **KHÔNG** xin: danh bạ, SMS, micro, camera, bộ nhớ, Bluetooth hay trạng thái điện thoại.
+App **KHÔNG** xin: danh bạ, SMS, micro, camera, bộ nhớ hay trạng thái điện thoại.
 
 Bạn có thể tắt quyền truy cập thông báo bất cứ lúc nào:
 **Cài đặt → Ứng dụng → Quyền đặc biệt → Quyền truy cập thông báo → tắt NaviCast.**
@@ -218,14 +263,16 @@ NaviCast dùng dịch vụ thanh toán của cửa hàng ứng dụng để xử
 - ✅ **Google Play Billing** — chỉ dùng để xử lý giao dịch mua một lần mở khoá ứng dụng sau thời gian dùng thử.
 - ✅ **Huawei IAP** — vai trò như Google Play Billing, cho bản cài từ AppGallery.
 - ✅ **Apple In-App Purchase** — vai trò giống Google Play Billing, cho bản iPhone.
-- ✅ **Nhà cung cấp dịch vụ bản đồ** — bản Ultimate trên Android và bản iPhone, dùng cho ô bản đồ, định tuyến và tìm địa điểm. Các dịch vụ này nhận toạ độ của bạn như nêu ở mục 2b.
-- ✅ **Cloudflare** — nhà cung cấp mạng đứng trước máy chủ tìm địa điểm của NaviCast. Xem mục 2d.
+- ✅ **Nhà cung cấp dịch vụ bản đồ** — dùng cho ô bản đồ, định tuyến và tìm địa điểm (bản Ultimate trên Android và bản iPhone), và tra giới hạn tốc độ (mọi phiên bản). Các dịch vụ này nhận toạ độ của bạn như nêu ở mục 2b.
+- ✅ **Cloudflare** — nhà cung cấp mạng đứng trước các máy chủ của NaviCast. Xem mục 2d.
 
 **Google Play Billing.** Khi bạn chọn mua, NaviCast chuyển bạn sang ứng dụng Google Play Store; Play Store thu thập và xử lý thanh toán hoàn toàn ở phía họ. NaviCast chỉ biết việc mở khoá có thành công hay không — không bao giờ nhận số thẻ, địa chỉ thanh toán hay phương tiện thanh toán. Việc Google xử lý dữ liệu thanh toán đó tuân theo **Chính sách Bảo mật của Google** (https://policies.google.com/privacy), không phải của chúng tôi.
 
 Với đồng hồ Huawei, chỉ đường tới đồng hồ bằng thông báo thường do **Huawei Health** chuyển tiếp, hoặc qua app NaviCast trên đồng hồ theo kết nối do Huawei Health quản lý.
 
-Ngoài đồng hồ Huawei, NaviCast còn hỗ trợ **đồng hồ Amazfit chạy Zepp OS**, qua một mini program NaviCast phát hành trên Zepp Store. Chỉ đường đi từ ứng dụng NaviCast sang ứng dụng Zepp trên cùng chiếc điện thoại, được bảo vệ bằng mã ghép nối bạn nhập một lần, rồi ứng dụng Zepp gửi sang đồng hồ qua Bluetooth. **Không có dữ liệu dẫn đường nào được gửi tới máy chủ nào của chúng tôi, và NaviCast không dùng dịch vụ đám mây nào của Zepp.** Dữ liệu chuyển đi gồm hướng rẽ hiện tại, khoảng cách tới khúc rẽ, tên đường, thời gian tới đích và, ở bản Ultimate nếu bạn đã bật bản đồ, ảnh bản đồ hoặc đường tuyến.
+Ngoài đồng hồ Huawei, NaviCast còn hỗ trợ **đồng hồ Amazfit chạy Zepp OS**, qua một mini program NaviCast phát hành trên Zepp Store. Chỉ đường đi từ ứng dụng NaviCast sang ứng dụng Zepp trên cùng chiếc điện thoại, qua một kết nối chỉ nằm trong máy, rồi ứng dụng Zepp gửi sang đồng hồ qua Bluetooth. **Không có dữ liệu dẫn đường nào được gửi tới máy chủ nào của chúng tôi, và NaviCast không dùng dịch vụ đám mây nào của Zepp.** Dữ liệu chuyển đi gồm hướng rẽ hiện tại, khoảng cách tới khúc rẽ, tên đường, thời gian tới đích và, ở bản Ultimate nếu bạn đã bật bản đồ, ảnh bản đồ hoặc đường tuyến.
+
+Hai ứng dụng nhận ra nhau bằng một mã ghép nối. Mặc định, đây là mã có sẵn và giống nhau ở mọi bản NaviCast, nên về nguyên tắc một ứng dụng khác cài trên điện thoại của bạn có thể đọc được chỉ đường đang chuyển qua.
 
 Mini program chỉ đọc kích thước và hình dạng màn hình đồng hồ, và giữ lựa chọn hiển thị trên đồng hồ (ngôn ngữ, tiết kiệm pin, loại phương tiện, việc bạn đã đồng ý thông báo quyền riêng tư). Nó **không xin và không thể đọc** vị trí, nhịp tim hay bất kỳ cảm biến sức khoẻ nào, và không có đường ra mạng riêng. Gỡ mini program hoặc ứng dụng trên điện thoại là xoá hết những gì NaviCast đã lưu.
 
@@ -241,7 +288,7 @@ Cụ thể:
 - Không chia sẻ với analytics provider.
 - Không chia sẻ với cơ quan thực thi pháp luật (chúng tôi không có dữ liệu để cung cấp).
 
-Ngoại lệ thứ nhất là **vị trí ở bản Ultimate**: trong lúc bạn dẫn đường, toạ độ được gửi tới các nhà cung cấp dịch vụ bản đồ nêu ở mục 2b để nhận về ô bản đồ, tuyến đường và tên địa điểm. Các dịch vụ này do bên thứ ba vận hành theo chính sách riêng của họ. Chúng tôi chỉ gửi đúng toạ độ và từ khoá cần cho yêu cầu đó — không kèm mã định danh, tài khoản, hay nội dung thông báo. Lượt tìm địa điểm, ở mọi phiên bản, đi qua máy chủ tìm kiếm riêng của NaviCast, và máy chủ này không giữ lại chúng (mục 2d).
+Ngoại lệ thứ nhất là **vị trí**: trong lúc bạn dẫn đường, toạ độ được gửi tới các nhà cung cấp dịch vụ bản đồ nêu ở mục 2b để nhận về ô bản đồ, tuyến đường và tên địa điểm (bản Ultimate và iPhone) hoặc giới hạn tốc độ (mọi phiên bản). Các dịch vụ này do bên thứ ba vận hành theo chính sách riêng của họ. Chúng tôi chỉ gửi đúng toạ độ và từ khoá cần cho yêu cầu đó — không kèm mã định danh, tài khoản, hay nội dung thông báo. Lượt tìm địa điểm, ở mọi phiên bản, đi qua máy chủ tìm kiếm riêng của NaviCast, và máy chủ này không giữ lại chúng (mục 2d). Thứ duy nhất được giữ là địa chỉ bạn chủ động đóng góp (mục 2e).
 
 Ngoại lệ thứ hai là **xử lý thanh toán**: nếu bạn mua hàng, giao dịch diễn ra trực tiếp giữa bạn và cửa hàng ứng dụng (**Google Play**, **AppGallery** hoặc **Apple**), theo chính sách bảo mật riêng của cửa hàng đó. NaviCast không nhận và không chuyển tiếp dữ liệu thanh toán đó — chúng tôi chỉ biết việc mở khoá có thành công hay không.
 
@@ -249,26 +296,26 @@ Ngoại lệ thứ hai là **xử lý thanh toán**: nếu bạn mua hàng, giao
 
 ## 6. Riêng tư trẻ em
 
-NaviCast không nhắm tới trẻ em dưới 13 tuổi. App không cố ý thu thập dữ liệu từ ai, kể cả trẻ em. Vì không thu thập gì, không có vấn đề gì về dữ liệu trẻ em cần lưu/xoá/báo cáo.
+NaviCast không nhắm tới trẻ em dưới 13 tuổi. App không cố ý thu thập dữ liệu từ ai, kể cả trẻ em. Chúng tôi không giữ thứ gì cho biết một người dùng là trẻ em.
 
 ---
 
 ## 7. Quyền của bạn
 
-Vì NaviCast không lưu dữ liệu cá nhân nào trên máy chủ, không có gì để truy cập, xoá hay xuất ra. Tuy nhiên:
+Máy chủ của NaviCast không lưu gì nhận ra được bạn, nên không có hồ sơ cá nhân nào để truy cập, xoá hay xuất ra. Địa chỉ đóng góp (mục 2e) không lần ngược được về bạn; nếu muốn gỡ một địa chỉ, hãy gửi địa chỉ ấy qua email, chúng tôi sẽ xoá. Ngoài ra bạn có thể:
 
 - **Để dừng app đọc thông báo**: thu hồi quyền (Cài đặt → Ứng dụng → Quyền đặc biệt → Quyền truy cập thông báo → NaviCast → tắt).
 - **Để dừng app hoàn toàn**: gỡ cài đặt. Toàn bộ cài đặt local sẽ bị xoá.
 - **Để hỏi thông tin**: liên hệ nhà phát triển (xem §10 dưới). Chúng tôi trả lời trong vòng 30 ngày.
 
-Nếu bạn ở EU/UK (GDPR/UK DPA), EEA, California (CCPA) hoặc các khu vực có luật tương tự, quyền truy cập/đính chính/xoá dữ liệu cá nhân được bảo toàn mặc định — đơn giản vì không có dữ liệu cá nhân nào đang được xử lý.
+Nếu bạn ở EU/UK (GDPR/UK DPA), EEA, California (CCPA) hoặc các khu vực có luật tương tự, quyền truy cập/đính chính/xoá dữ liệu cá nhân được bảo toàn — hãy liên hệ chúng tôi theo §10.
 
 ---
 
 ## 8. Bảo mật
 
 NaviCast tuân thủ best practice bảo mật:
-- Nội dung thông báo được xử lý **trên thiết bị**, trừ tên điểm đến ở bản Ultimate (mục 2d). Máy chủ duy nhất của NaviCast là máy chủ tìm địa điểm (mục 2d), không giữ từ khoá tìm kiếm, toạ độ hay địa chỉ IP.
+- Nội dung thông báo được xử lý **trên thiết bị**, trừ tên điểm đến ở bản Ultimate (mục 2d). Máy chủ tìm địa điểm của NaviCast (mục 2d) không giữ từ khoá tìm kiếm, toạ độ tìm kiếm hay địa chỉ IP. Nó chỉ giữ địa chỉ bạn chủ động đóng góp (mục 2e).
 - Nội dung thông báo giữ trong RAM tạm thời cho 1 phiên dẫn đường, sau đó giải phóng.
 - Nội dung thông báo **không bao giờ** được ghi nhật ký trong bản phát hành.
 
@@ -279,7 +326,7 @@ NaviCast tuân thủ best practice bảo mật:
 Nếu chính sách thay đổi:
 1. Cập nhật ngày "Cập nhật lần cuối" ở đầu file.
 2. Ghi chú trong phần giới thiệu bản cập nhật.
-3. Nếu thay đổi mang tính trọng yếu (vd nếu chúng tôi bao giờ bắt đầu thu thập dữ liệu — chưa có kế hoạch nào như vậy), chúng tôi sẽ yêu cầu user đồng ý explicit trước khi thay đổi có hiệu lực.
+3. Nếu thay đổi mang tính trọng yếu (ví dụ có thêm loại dữ liệu được lưu), ứng dụng sẽ hỏi bạn đồng ý trước khi gửi dữ liệu đó.
 
 Bạn có thể xem phiên bản hiện tại tại: `https://gioiktvt.github.io/navicast-legal/privacy-policy-vi.html` (Tiếng Việt) `https://gioiktvt.github.io/navicast-legal/privacy-policy.html` (English) hoặc `https://gioiktvt.github.io/navicast-legal/privacy-policy-zh.html` (简体中文).
 
@@ -299,8 +346,9 @@ Vui lòng dùng tiếng Việt hoặc tiếng Anh.
 
 "Google Maps" và logo Google Maps là nhãn hiệu của Google LLC.
 "Huawei", "Huawei Health", "Huawei Watch", "Huawei Band", "Huawei Watch GT", "Huawei Watch Fit" là nhãn hiệu của Huawei Technologies Co., Ltd.
+"Amazfit" và "Zepp" là nhãn hiệu của Zepp Health Corporation. "Xiaomi" và "Mi Fitness" là nhãn hiệu của Xiaomi Inc.
 
-NaviCast là **ứng dụng độc lập của bên thứ ba**. NaviCast **không liên kết, không được tài trợ, không được chứng thực** bởi Google hay Huawei.
+NaviCast là **ứng dụng độc lập của bên thứ ba**. NaviCast **không liên kết, không được tài trợ, không được chứng thực** bởi Google, Huawei, Zepp Health hay Xiaomi.
 
 ---
 

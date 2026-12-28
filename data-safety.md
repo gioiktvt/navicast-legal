@@ -8,13 +8,14 @@ lang: en
 # NaviCast — Data Safety
 
 **App**: NaviCast
-**Last updated**: 2026-12-10
+**Last updated**: 2026-12-28
 
 This page summarizes, for transparency, what NaviCast declares in the Google Play
-"Data safety" section. The short version: **three things leave your device, none of them stored** — what you type into
-the search box (with an approximate position), precise location on the Ultimate tier, and, on the
+"Data safety" section. The short version: **on Android, five things can leave your device, and only the last one is stored** — what you type into
+the search box (with an approximate position), precise location on the Ultimate tier, a short trail of recent coordinates to look up the speed limit (all tiers), and, on the
 Ultimate tier while NaviCast is relaying navigation, the **name of your destination** so the route
-can be drawn on your watch. Nothing else from a notification is sent.
+can be drawn on your watch; and, only if you press the button yourself, **an address you contribute** with its position on
+the map (Vietnam only, from Android 1.0.59). Nothing else from a notification is sent.
 
 ---
 
@@ -22,9 +23,9 @@ can be drawn on your watch. Nothing else from a notification is sent.
 
 | Question | Answer |
 |---|---|
-| Does the app collect or share any of the required user data types? | **Yes — location, and search terms when you search for a destination** |
+| Does the app collect or share any of the required user data types? | **Yes — location, search terms when you search for a destination, and addresses you choose to contribute** |
 | Is collected data encrypted in transit? | **Yes** |
-| Can users request that their data be deleted? | N/A — nothing is stored off-device |
+| Can users request that their data be deleted? | N/A — the only thing stored off-device is a contributed address, kept without your name, account, IP address or device identifier, so we cannot tell which one is yours |
 
 NaviCast has no user account, no analytics, and no advertising. It does not read
 contacts, SMS, microphone, camera, calendar, or storage. It reads Google Maps navigation
@@ -33,7 +34,7 @@ and discards the original content. **Nothing from a notification is transmitted 
 exception: on the Ultimate tier, the name of your destination is sent to the place-search service,
 once per trip, to look up its coordinates and draw your route on the watch.**
 
-**Three kinds of data leave the device, all only for app functionality:**
+**Four kinds of data leave the device, all only for app functionality:**
 
 1. **Search terms and an approximate position** — when you search for a destination (all tiers), the text you type and
    a position rounded to about 100 m are sent to NaviCast's search service so nearby results come first. Nothing is
@@ -46,13 +47,14 @@ once per trip, to look up its coordinates and draw your route on the watch.**
    the notification and sends **that name alone** to the place-search service, once per trip, to look up its
    coordinates and draw the route on your watch. Nothing else from the notification is sent, and the name is not
    stored.
+4. **Recent coordinates for the speed limit — all tiers.** While Google Maps is navigating, NaviCast reads precise
+   location, including **background location** on Android 10 and later, and from time to time sends a short trail of
+   recent coordinates and your vehicle type to a public map service to look up the speed limit of the road. Under
+   Google's definitions this is *collected* and *shared*. Optional: turn off **Show speed limits**, or refuse the
+   permission.
 
-**Location read on the device but NOT transmitted — all tiers.** NaviCast also reads precise location, including
-**background location** on Android 10 and later, for the speed-limit, speed-camera and road-sign warnings it shows on
-your watch while Google Maps is navigating. Those coordinates are used **on the device only** and are **not collected
-and not shared** under Google's definitions: the cameras and signs come from a data pack already on the device, and the
-request that fetches the right pack carries the **country code only**. This permission is optional — refusing it stops
-only these warnings. See *Privacy Policy, section 2b*.
+**Speed-camera and road-sign warnings do not send your coordinates.** They come from a data pack already on the device, and the
+request that fetches the right pack carries the **country code only**. See *Privacy Policy, section 2b*.
 
 NaviCast keeps no location history and no search history off the device.
 
@@ -74,7 +76,7 @@ For every data type Google Play lists except location and app activity, NaviCast
 | Files & docs | ❌ No | ❌ No |
 | Calendar | ❌ No | ❌ No |
 | Contacts | ❌ No | ❌ No |
-| **App activity** (in-app search terms) | ✅ **Yes** — see note below | ❌ No |
+| **App activity** (in-app search terms; addresses you contribute, as *other user-generated content*) | ✅ **Yes** — see notes below | ❌ No |
 | Web browsing history | ❌ No | ❌ No |
 | App info & performance (crash logs, diagnostics) | ❌ No | ❌ No |
 | Device or other IDs | ❌ No | ❌ No |
@@ -96,16 +98,20 @@ has none. No other part of a navigation notification is transmitted anywhere —
 distance, not the ETA. This entry covers what you type into the search box, plus the destination
 name alone on the Ultimate tier while relaying.
 
-Precise location on the Ultimate tier is unchanged: it goes to the map service providers while you
-navigate, as before.
+Precise location goes to the map service providers while you navigate: for the live map and routing on the Ultimate
+tier, and for the speed limit on all tiers.
 
-**Background location (Android 10+, all tiers)** is declared in the manifest and requested at runtime, but the
-coordinates it produces are **never transmitted**: they drive the speed-limit, speed-camera and road-sign warnings on
-the device. In the Play declaration this adds no data type — nothing leaves the device for it — but it does require the
-separate *Background location access* form, with the demonstration video.
+**Contributed addresses (Android 1.0.59+, Vietnam only)** — declared as *App activity → Other user-generated content*:
+collected, **stored**, not shared, **optional** (nothing is sent unless you press the button), purpose **App functionality**,
+encrypted in transit. What is stored: the street and house number, its coordinates, whether you placed a pin or shared a
+link, the date, and a one-way code, different for every address, used only to count how many different people confirmed it.
+Not stored: your name, account, IP address or device identifier. See the Privacy Policy, section 2e.
 
-→ Collected: **app activity** (search terms) and **location** — for **App functionality** only, encrypted in transit,
-not stored. Shared: **precise location on the Ultimate tier** only, with map service providers. Every other data type:
+**Background location (Android 10+, all tiers)** is requested so that the speed-limit, speed-camera and road-sign
+warnings keep working while Google Maps is on screen. Of these, only the speed-limit lookup sends coordinates.
+
+→ Collected: **app activity** (search terms; contributed addresses) and **location** — for **App functionality** only, encrypted in transit,
+not stored, except a contributed address. Shared: **precise location**, with map service providers. Every other data type:
 not collected, not shared.
 
 ---
@@ -117,7 +123,8 @@ notification. Under Google Play's Data Safety guidance, "collected" means **data
 transmitted off the device**. NaviCast reads the notification only locally, keeps it
 briefly in memory to draw a turn icon and distance, produces a local notification,
 and then discards it. No notification text, title, or content is transmitted to a
-server, written to disk, logged in release builds, or shared with other apps.
+server, written to disk or logged in release builds, except that on the Ultimate tier the destination name is sent to look up its
+coordinates, as described above. The current direction is passed to your watch's companion app so your watch can show it.
 
 ---
 
