@@ -10,7 +10,7 @@ lang: vi
 **Tên ứng dụng**: NaviCast
 **Nhà phát triển**: Tri Tue Viet (Tran Van Gioi) (gioitv86@gmail.com)
 **Ngày hiệu lực**: 2026-05-08
-**Cập nhật lần cuối**: 2026-12-28
+**Cập nhật lần cuối**: 2026-12-29
 
 ---
 
@@ -207,8 +207,8 @@ Khi dữ liệu bản đồ thiếu một số nhà và bạn tự đặt ghim v
   (không có giờ phút).
 - **Những gì không lưu**: tên, tài khoản, địa chỉ IP hay mã thiết bị của bạn. Một mã một chiều, khác nhau ở mỗi
   địa chỉ, giúp máy chủ đếm có bao nhiêu người khác nhau cùng xác nhận một địa chỉ.
-- **Dùng để làm gì**: khi đủ nhiều người xác nhận cùng một vị trí, vị trí ấy được hiện cho người khác tìm địa
-  chỉ đó.
+- **Dùng để làm gì**: khi đủ nhiều người xác nhận cùng một vị trí, hoặc khi vị trí khớp với dữ liệu bản đồ hay được chúng tôi
+  kiểm tra, vị trí ấy được hiện cho người khác tìm địa chỉ đó.
 - Xin đừng đóng góp địa chỉ mà bạn muốn giữ riêng.
 
 

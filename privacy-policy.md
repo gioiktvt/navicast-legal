@@ -10,7 +10,7 @@ lang: en
 **App name**: NaviCast
 **Developer**: Tri Tue Viet (Tran Van Gioi) (gioitv86@gmail.com)
 **Effective date**: 2026-05-08
-**Last updated**: 2026-12-28
+**Last updated**: 2026-12-29
 
 ---
 
@@ -213,7 +213,8 @@ numbered address, NaviCast may ask whether you want to contribute the correct po
   a link, and the date (not the time of day).
 - **What is not stored**: your name, account, IP address or device identifier. A one-way code, different for
   every address, lets the server count how many different people confirmed the same address.
-- **Use**: once enough people agree on a position, it is shown to other users who search for that address.
+- **Use**: once enough people agree on a position, or once the position matches map data or has been checked by us, it is
+  shown to other users who search for that address.
 - Please do not contribute an address you would rather keep private.
 
 
