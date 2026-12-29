@@ -8,14 +8,14 @@ lang: en
 # NaviCast — Data Safety
 
 **App**: NaviCast
-**Last updated**: 2026-12-28
+**Last updated**: 2026-12-29
 
 This page summarizes, for transparency, what NaviCast declares in the Google Play
 "Data safety" section. The short version: **on Android, five things can leave your device, and only the last one is stored** — what you type into
 the search box (with an approximate position), precise location on the Ultimate tier, a short trail of recent coordinates to look up the speed limit (all tiers), and, on the
 Ultimate tier while NaviCast is relaying navigation, the **name of your destination** so the route
 can be drawn on your watch; and, only if you press the button yourself, **an address you contribute** with its position on
-the map (Vietnam only, from Android 1.0.59). Nothing else from a notification is sent.
+the map (from Android 1.0.59, opened country by country). Nothing else from a notification is sent.
 
 ---
 
@@ -101,7 +101,7 @@ name alone on the Ultimate tier while relaying.
 Precise location goes to the map service providers while you navigate: for the live map and routing on the Ultimate
 tier, and for the speed limit on all tiers.
 
-**Contributed addresses (Android 1.0.59+, Vietnam only)** — declared as *App activity → Other user-generated content*:
+**Contributed addresses (Android 1.0.59+, opened country by country)** — declared as *App activity → Other user-generated content*:
 collected, **stored**, not shared, **optional** (nothing is sent unless you press the button), purpose **App functionality**,
 encrypted in transit. What is stored: the street and house number, its coordinates, whether you placed a pin or shared a
 link, the date, and a one-way code, different for every address, used only to count how many different people confirmed it.

@@ -204,7 +204,7 @@ server.
 
 ## 2e. Addresses you contribute
 
-*In the iPhone app and the Android app (from 1.0.59), and used for addresses in Vietnam only.*
+*In the iPhone app and the Android app (from 1.0.59). The feature is being opened country by country.*
 
 When a house number is missing from the map data and you place the pin yourself or confirm the estimated position, or you share a map link to a
 numbered address, NaviCast may ask whether you want to contribute the correct position. **Nothing is sent unless you press the button.**

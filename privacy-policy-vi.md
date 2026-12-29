@@ -198,7 +198,7 @@ Từ bản iPhone 1.0.4 và bản Android 1.0.35, NaviCast tìm địa điểm q
 
 ## 2e. Địa chỉ bạn đóng góp
 
-*Có trên bản iPhone và bản Android (từ 1.0.59), và chỉ dùng cho địa chỉ ở Việt Nam.*
+*Có trên bản iPhone và bản Android (từ 1.0.59). Tính năng được mở dần theo từng quốc gia.*
 
 Khi dữ liệu bản đồ thiếu một số nhà và bạn tự đặt ghim vào đúng chỗ hoặc xác nhận vị trí ước lượng, hay khi bạn chia sẻ liên kết bản đồ tới một
 địa chỉ có số nhà, NaviCast có thể hỏi bạn có muốn đóng góp vị trí đúng không. **Không có gì được gửi đi nếu bạn không bấm nút.**
